@@ -95,3 +95,9 @@ footer a{color:var(--text)}
 .qa dt{font-size:18px;margin-top:1.6em;padding-top:1.2em;border-top:1px solid var(--line)}
 .qa dt:first-child{border-top:none;padding-top:0;margin-top:0}
 .qa dd{margin:.5em 0 0 0}
+.tvpost{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start;background:var(--panel);border:1px solid var(--line);padding:18px;margin:20px 0}
+.tvpost video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.tvpost time{color:var(--wall);font-size:14px;letter-spacing:.1em}
+.tvpost h3{margin:.2em 0 .4em}
+.tvpost .song{color:var(--glow);margin:.2em 0}
+@media(max-width:560px){.tvpost{grid-template-columns:1fr}.tvpost video{max-width:280px;margin:0 auto}}
