@@ -113,7 +113,7 @@ h1,h2,h3,dt,figcaption{text-wrap:balance}
 p,li,dd,td{text-wrap:pretty}
 html:lang(ja) :is(h1,h2,h3,th,td,dt,figcaption,.kicker,.btn,.badge,.song,.sign,.card p,.hero p,.notice p,.videos,footer){word-break:keep-all;overflow-wrap:anywhere}
 html:lang(ja) :is(th,td){overflow-wrap:break-word}
-html:lang(ja) :is(.in > p,.split p,.faq dd,.check li){text-align:justify;max-width:41em}
+html:lang(ja) :is(.in > p,.split p,.faq dd,.check li){word-break:keep-all;overflow-wrap:anywhere;max-width:41em}
 html:lang(ja) :is(.hero p,.card p,.notice p,p.song){text-align:inherit}
 html:lang(en) :is(.in > p,.split p,.faq dd,.check li){max-width:68ch}
 nav wbr,.btn wbr,.lang wbr{display:none}
