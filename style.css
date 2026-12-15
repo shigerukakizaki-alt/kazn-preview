@@ -103,3 +103,17 @@ footer a{color:var(--text)}
 .tvpost h3{margin:.2em 0 .4em}
 .tvpost .song{color:var(--glow);margin:.2em 0}
 @media(max-width:560px){.tvpost{grid-template-columns:1fr}.tvpost video{max-width:280px;margin:0 auto}}
+
+/* ================= 組版（編集の基本ルール 2026-12-15） =================
+   日本語：禁則は厳格に／見出し・短い文は文節で改行（語の途中で切らない）／本文は両端揃え・1行40字前後まで
+   英語　：左揃え・見出しは行の長さをそろえる・最終行に1語だけ残さない・1行を長くしすぎない
+   文節の切れ目（<wbr>）と引用符の整理は build.sh の最後で入れている */
+body{overflow-wrap:break-word;line-break:strict;text-autospace:normal;hyphens:manual;-webkit-hyphens:manual}
+h1,h2,h3,dt,figcaption{text-wrap:balance}
+p,li,dd,td{text-wrap:pretty}
+html:lang(ja) :is(h1,h2,h3,th,td,dt,figcaption,.kicker,.btn,.badge,.song,.sign,.card p,.hero p,.notice p,.videos,footer){word-break:keep-all;overflow-wrap:anywhere}
+html:lang(ja) :is(th,td){overflow-wrap:break-word}
+html:lang(ja) :is(.in > p,.split p,.faq dd,.check li){text-align:justify;max-width:41em}
+html:lang(ja) :is(.hero p,.card p,.notice p,p.song){text-align:inherit}
+html:lang(en) :is(.in > p,.split p,.faq dd,.check li){max-width:68ch}
+nav wbr,.btn wbr,.lang wbr{display:none}
