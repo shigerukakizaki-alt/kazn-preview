@@ -82,5 +82,6 @@
 <p><a href="https://www.instagram.com/kazn663/" target="_blank" rel="noopener">Instagram @kazn663</a></p>
 <p>© KAZN</p>
 </footer>
+<script>/* SNSに出した日時から、日付とお知らせを表示する */document.querySelectorAll("[data-pub]").forEach(function(e){if(Date.now()>=Date.parse(e.getAttribute("data-pub")))e.hidden=false});</script>
 </body>
 </html>
